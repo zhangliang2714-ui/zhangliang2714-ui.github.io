@@ -1,111 +1,10 @@
 [
   {
-    "title": "Electrolyte and gas flow rate balance in flow cells for lithium-mediated ammonia electrosynthesis",
-    "url": "https://doi.org/10.1039/d6fd00090h",
-    "source": "Faraday Discussions",
-    "publishedAt": "2027-01-01",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
-    "query": "lithium ion battery fast charging mechanism",
-    "type": "paper",
-    "review": "unreviewed",
-    "topics": [
-      "fast-charge",
-      "electrolyte"
-    ],
-    "companies": [],
-    "technologyRoutes": [],
-    "entityIds": [
-      "fast-charge",
-      "sodium-ion",
-      "solid-state",
-      "electrolyte"
-    ],
-    "evidenceType": "paper",
-    "claim": "lithium ion battery fast charging mechanism",
-    "sourceUrl": "https://doi.org/10.1039/d6fd00090h",
-    "evidenceLevel": "medium"
-  },
-  {
-    "title": "Ionic Transport Enhancement in Sodium Salt–Modified Graphene Oxide Solid Electrolytes",
-    "url": "https://doi.org/10.5829/ije.2027.40.02b.03",
-    "source": "International Journal of Engineering",
-    "publishedAt": "2027-01-01",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
-    "query": "lithium ion battery fast charging mechanism",
-    "type": "paper",
-    "review": "unreviewed",
-    "topics": [
-      "fast-charge",
-      "electrolyte"
-    ],
-    "companies": [],
-    "technologyRoutes": [
-      "sodium-hard-carbon"
-    ],
-    "entityIds": [
-      "fast-charge",
-      "sodium-ion",
-      "solid-state",
-      "electrolyte",
-      "sodium-hard-carbon"
-    ],
-    "evidenceType": "paper",
-    "claim": "lithium ion battery fast charging mechanism",
-    "sourceUrl": "https://doi.org/10.5829/ije.2027.40.02b.03",
-    "evidenceLevel": "medium"
-  },
-  {
-    "title": "Techno-Economic and Life Cycle Assessment for a Hydrogen Production System Using Renewable Energy",
-    "url": "https://doi.org/10.32604/ee.2026.082598",
-    "source": "Energy Engineering",
-    "publishedAt": "2027-01-01",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
-    "query": "lithium ion battery fast charging mechanism",
-    "type": "paper",
-    "review": "unreviewed",
-    "topics": [
-      "fast-charge"
-    ],
-    "companies": [],
-    "technologyRoutes": [],
-    "entityIds": [
-      "fast-charge",
-      "bms"
-    ],
-    "evidenceType": "paper",
-    "claim": "lithium ion battery fast charging mechanism",
-    "sourceUrl": "https://doi.org/10.32604/ee.2026.082598",
-    "evidenceLevel": "medium"
-  },
-  {
-    "title": "Using quantum mechanics to gain fundamental insights into heterogeneous catalysis powered by carbon-emission-free electricity: building reliable models of complex systems",
-    "url": "https://doi.org/10.1039/d6ey00160b",
-    "source": "EES Catalysis",
-    "publishedAt": "2027-01-01",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
-    "query": "lithium ion battery fast charging mechanism",
-    "type": "paper",
-    "review": "unreviewed",
-    "topics": [
-      "fast-charge"
-    ],
-    "companies": [],
-    "technologyRoutes": [],
-    "entityIds": [
-      "fast-charge",
-      "bms"
-    ],
-    "evidenceType": "paper",
-    "claim": "lithium ion battery fast charging mechanism",
-    "sourceUrl": "https://doi.org/10.1039/d6ey00160b",
-    "evidenceLevel": "medium"
-  },
-  {
     "title": "Leachate-Induced Groundwater Contamination Near the Pugu Kinyamwezi Dumpsite, Dar es Salaam, Tanzania: Hadrochemical Facies and Pollution Risks",
     "url": "https://doi.org/10.52293/wes.1206.1103",
     "source": "Water and Environmental Sustainability",
     "publishedAt": "2027-03-30",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
     "query": "sodium ion battery hard carbon review",
     "type": "paper",
     "review": "unreviewed",
@@ -131,7 +30,7 @@
     "url": "https://doi.org/10.1039/d6rp00608f",
     "source": "Chemistry Education Research and Practice",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
     "query": "sodium ion battery hard carbon review",
     "type": "paper",
     "review": "unreviewed",
@@ -157,7 +56,7 @@
     "url": "https://doi.org/10.5829/ije.2027.40.06c.02",
     "source": "International Journal of Engineering",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
     "query": "sodium ion battery hard carbon review",
     "type": "paper",
     "review": "unreviewed",
@@ -183,7 +82,7 @@
     "url": "https://doi.org/10.53464/jmte.03.2026",
     "source": "Journal of marine Technology and Environment",
     "publishedAt": "2026-12-01",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
     "query": "sodium ion battery hard carbon review",
     "type": "paper",
     "review": "unreviewed",
@@ -205,11 +104,57 @@
     "evidenceLevel": "medium"
   },
   {
+    "title": "Techno-Economic and Life Cycle Assessment for a Hydrogen Production System Using Renewable Energy",
+    "url": "https://doi.org/10.32604/ee.2026.082598",
+    "source": "Energy Engineering",
+    "publishedAt": "2027-01-01",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
+    "query": "dry electrode lithium ion battery manufacturing",
+    "type": "paper",
+    "review": "unreviewed",
+    "topics": [
+      "dry-electrode"
+    ],
+    "companies": [],
+    "technologyRoutes": [],
+    "entityIds": [
+      "dry-electrode",
+      "bms"
+    ],
+    "evidenceType": "paper",
+    "claim": "dry electrode lithium ion battery manufacturing",
+    "sourceUrl": "https://doi.org/10.32604/ee.2026.082598",
+    "evidenceLevel": "medium"
+  },
+  {
+    "title": "Using quantum mechanics to gain fundamental insights into heterogeneous catalysis powered by carbon-emission-free electricity: building reliable models of complex systems",
+    "url": "https://doi.org/10.1039/d6ey00160b",
+    "source": "EES Catalysis",
+    "publishedAt": "2027-01-01",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
+    "query": "dry electrode lithium ion battery manufacturing",
+    "type": "paper",
+    "review": "unreviewed",
+    "topics": [
+      "dry-electrode"
+    ],
+    "companies": [],
+    "technologyRoutes": [],
+    "entityIds": [
+      "dry-electrode",
+      "bms"
+    ],
+    "evidenceType": "paper",
+    "claim": "dry electrode lithium ion battery manufacturing",
+    "sourceUrl": "https://doi.org/10.1039/d6ey00160b",
+    "evidenceLevel": "medium"
+  },
+  {
     "title": "Spiers Memorial Lecture. Bridging electrochemical devices across Earth and space: A planetary perspective",
     "url": "https://doi.org/10.1039/d6fd00142d",
     "source": "Faraday Discussions",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
     "query": "dry electrode lithium ion battery manufacturing",
     "type": "paper",
     "review": "unreviewed",
@@ -227,11 +172,66 @@
     "evidenceLevel": "medium"
   },
   {
+    "title": "Electrolyte and gas flow rate balance in flow cells for lithium-mediated ammonia electrosynthesis",
+    "url": "https://doi.org/10.1039/d6fd00090h",
+    "source": "Faraday Discussions",
+    "publishedAt": "2027-01-01",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
+    "query": "solid state battery electrolyte interface",
+    "type": "paper",
+    "review": "unreviewed",
+    "topics": [
+      "solid-state",
+      "electrolyte"
+    ],
+    "companies": [],
+    "technologyRoutes": [],
+    "entityIds": [
+      "fast-charge",
+      "sodium-ion",
+      "solid-state",
+      "electrolyte"
+    ],
+    "evidenceType": "paper",
+    "claim": "solid state battery electrolyte interface",
+    "sourceUrl": "https://doi.org/10.1039/d6fd00090h",
+    "evidenceLevel": "medium"
+  },
+  {
+    "title": "Ionic Transport Enhancement in Sodium Salt–Modified Graphene Oxide Solid Electrolytes",
+    "url": "https://doi.org/10.5829/ije.2027.40.02b.03",
+    "source": "International Journal of Engineering",
+    "publishedAt": "2027-01-01",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
+    "query": "solid state battery electrolyte interface",
+    "type": "paper",
+    "review": "unreviewed",
+    "topics": [
+      "solid-state",
+      "electrolyte"
+    ],
+    "companies": [],
+    "technologyRoutes": [
+      "sodium-hard-carbon"
+    ],
+    "entityIds": [
+      "fast-charge",
+      "sodium-ion",
+      "solid-state",
+      "electrolyte",
+      "sodium-hard-carbon"
+    ],
+    "evidenceType": "paper",
+    "claim": "solid state battery electrolyte interface",
+    "sourceUrl": "https://doi.org/10.5829/ije.2027.40.02b.03",
+    "evidenceLevel": "medium"
+  },
+  {
     "title": "Electrolysis without electrodes: thermodynamic and kinetic insights into decoupled alkaline water electrolysis",
     "url": "https://doi.org/10.1039/d6fd00117c",
     "source": "Faraday Discussions",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
     "query": "solid state battery electrolyte interface",
     "type": "paper",
     "review": "unreviewed",
@@ -258,7 +258,7 @@
     "url": "https://doi.org/10.1039/d6fd00118a",
     "source": "Faraday Discussions",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
     "query": "solid state battery electrolyte interface",
     "type": "paper",
     "review": "unreviewed",
@@ -283,105 +283,11 @@
     "evidenceLevel": "medium"
   },
   {
-    "title": "Continuous gradient composite solid electrolyte with differentiated functions toward electrodes for high-performance lithium metal batteries",
-    "url": "https://doi.org/10.26599/nre.2026.9120290",
-    "source": "Nano Research Energy",
-    "publishedAt": "2026-11-26",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
-    "query": "lithium battery separator electrolyte safety",
-    "type": "paper",
-    "review": "unreviewed",
-    "topics": [
-      "separator",
-      "electrolyte"
-    ],
-    "companies": [],
-    "technologyRoutes": [],
-    "entityIds": [
-      "fast-charge",
-      "sodium-ion",
-      "solid-state",
-      "dry-electrode",
-      "separator",
-      "electrolyte",
-      "current-collector",
-      "bms",
-      "thermal-management"
-    ],
-    "evidenceType": "paper",
-    "claim": "lithium battery separator electrolyte safety",
-    "sourceUrl": "https://doi.org/10.26599/nre.2026.9120290",
-    "evidenceLevel": "medium"
-  },
-  {
-    "title": "SEI Evolution on Siloxene Anodes in Solid and Liquid Electrolytes via an Ion‐Sieving/Electron‐Conducting Interfacial Layer",
-    "url": "https://doi.org/10.1002/aenm.71856",
-    "source": "Advanced Energy Materials",
-    "publishedAt": "2026-11-26",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
-    "query": "lithium battery separator electrolyte safety",
-    "type": "paper",
-    "review": "unreviewed",
-    "topics": [
-      "separator",
-      "electrolyte"
-    ],
-    "companies": [],
-    "technologyRoutes": [],
-    "entityIds": [
-      "fast-charge",
-      "sodium-ion",
-      "solid-state",
-      "separator",
-      "electrolyte",
-      "anode",
-      "current-collector",
-      "bms",
-      "thermal-management"
-    ],
-    "evidenceType": "paper",
-    "claim": "lithium battery separator electrolyte safety",
-    "sourceUrl": "https://doi.org/10.1002/aenm.71856",
-    "evidenceLevel": "medium"
-  },
-  {
-    "title": "Atomistic simulation synthesis of Li x TiO 2 nanoporous as an anode electrode material for energy storage in lithium-ion batteries",
-    "url": "https://doi.org/10.1051/matecconf/202642705008",
-    "source": "MATEC Web of Conferences",
-    "publishedAt": "2026-11-26",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
-    "query": "lithium battery separator electrolyte safety",
-    "type": "paper",
-    "review": "unreviewed",
-    "topics": [
-      "separator",
-      "electrolyte"
-    ],
-    "companies": [],
-    "technologyRoutes": [],
-    "entityIds": [
-      "fast-charge",
-      "sodium-ion",
-      "solid-state",
-      "dry-electrode",
-      "separator",
-      "electrolyte",
-      "anode",
-      "current-collector",
-      "bms",
-      "thermal-management"
-    ],
-    "evidenceType": "paper",
-    "claim": "lithium battery separator electrolyte safety",
-    "sourceUrl": "https://doi.org/10.1051/matecconf/202642705008",
-    "evidenceLevel": "medium"
-  },
-  {
     "title": "Spike Sintering Tailored to Scrap Black Mass with a Low‐Defect Crystal Structure for Direct Single‐Crystal Upcycling of Layered Cathode Materials",
     "url": "https://doi.org/10.1002/advs.78902",
     "source": "Advanced Science",
     "publishedAt": "2026-11-25",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
     "query": "lithium ion battery recycling black mass hydrometallurgy direct recycling",
     "type": "paper",
     "review": "unreviewed",
@@ -423,7 +329,7 @@
     "url": "https://doi.org/10.1002/est2.70591",
     "source": "Energy Storage",
     "publishedAt": "2026-11-25",
-    "collectedAt": "2026-11-28T03:54:04.676Z",
+    "collectedAt": "2026-11-29T03:02:34.426Z",
     "query": "lithium ion battery recycling black mass hydrometallurgy direct recycling",
     "type": "paper",
     "review": "unreviewed",
