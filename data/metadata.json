@@ -1,28 +1,12 @@
 {
-  "collectedAt": "2026-11-29T03:02:34.426Z",
+  "collectedAt": "2026-11-30T03:26:41.270Z",
   "sources": {
     "papers": "OpenAlex API",
     "news": "Google News RSS",
     "videos": "YouTube search links",
     "patents": "Google Patents search links"
   },
-  "errors": [
-    {
-      "source": "OpenAlex",
-      "query": "lithium ion battery fast charging mechanism",
-      "message": "429 Too Many Requests: https://api.openalex.org/works?search=lithium+ion+battery+fast+charging+mechanism&filter=from_publication_date%3A2025-01-01&sort=publication_date%3Adesc&per-page=4"
-    },
-    {
-      "source": "Google News RSS",
-      "query": "Tesla 4680 dry electrode battery",
-      "message": "429 Too Many Requests: https://news.google.com/rss/search?q=Tesla%204680%20dry%20electrode%20battery&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "source": "OpenAlex",
-      "query": "lithium battery separator electrolyte safety",
-      "message": "429 Too Many Requests: https://api.openalex.org/works?search=lithium+battery+separator+electrolyte+safety&filter=from_publication_date%3A2025-01-01&sort=publication_date%3Adesc&per-page=4"
-    }
-  ],
+  "errors": [],
   "taxonomy": {
     "topics": [
       "fast-charge",
