@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:32:29.003Z",
+  "generatedAt": "2026-12-04T11:02:48.645Z",
   "schema": "battery-evidence-index-v1",
   "items": [
     {
@@ -10,7 +10,7 @@
       "source": "Faraday Discussions",
       "sourceUrl": "https://doi.org/10.1039/d6fd00090h",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -36,7 +36,7 @@
       "source": "International Journal of Engineering",
       "sourceUrl": "https://doi.org/10.5829/ije.2027.40.02b.03",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -65,7 +65,7 @@
       "source": "Energy Engineering",
       "sourceUrl": "https://doi.org/10.32604/ee.2026.082598",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -88,7 +88,7 @@
       "source": "EES Catalysis",
       "sourceUrl": "https://doi.org/10.1039/d6ey00160b",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -111,7 +111,7 @@
       "source": "Water and Environmental Sustainability",
       "sourceUrl": "https://doi.org/10.52293/wes.1206.1103",
       "publishedAt": "2027-03-30",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -137,7 +137,7 @@
       "source": "Chemistry Education Research and Practice",
       "sourceUrl": "https://doi.org/10.1039/d6rp00608f",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -163,7 +163,7 @@
       "source": "EES batteries.",
       "sourceUrl": "https://doi.org/10.1039/d6eb00121a",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -195,7 +195,7 @@
       "source": "International Journal of Engineering",
       "sourceUrl": "https://doi.org/10.5829/ije.2027.40.06c.02",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -221,7 +221,7 @@
       "source": "RSC Sustainability",
       "sourceUrl": "https://doi.org/10.1039/d6su00473c",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -253,7 +253,7 @@
       "source": "Faraday Discussions",
       "sourceUrl": "https://doi.org/10.1039/d6fd00117c",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -280,7 +280,7 @@
       "source": "Faraday Discussions",
       "sourceUrl": "https://doi.org/10.1039/d6fd00118a",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -309,7 +309,7 @@
       "source": "EES batteries.",
       "sourceUrl": "https://doi.org/10.1039/d6eb00240d",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -337,14 +337,14 @@
       "review": "unreviewed"
     },
     {
-      "id": "https://doi.org/10.69650/rast.2027.265805",
-      "title": "Hydrogen Production in the Clean Energy Transition: Technologies, Challenges, and Future Opportunities",
+      "id": "https://doi.org/10.1039/d6nr03770d",
+      "title": "Mitigating degradation in high-voltage LiNi 0.5 Mn 1.5 O 4 cathodes via spray pyrolysis synthesis of single crystals with enhanced interfacial stability performance",
       "claim": "lithium battery separator electrolyte safety",
-      "url": "https://doi.org/10.69650/rast.2027.265805",
-      "source": "Journal of Renewable Energy and Smart Grid Technology",
-      "sourceUrl": "https://doi.org/10.69650/rast.2027.265805",
-      "publishedAt": "2026-12-02",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "url": "https://doi.org/10.1039/d6nr03770d",
+      "source": "Nanoscale",
+      "sourceUrl": "https://doi.org/10.1039/d6nr03770d",
+      "publishedAt": "2026-12-03",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -353,6 +353,7 @@
         "solid-state",
         "separator",
         "electrolyte",
+        "cathode",
         "current-collector",
         "bms",
         "thermal-management"
@@ -367,14 +368,14 @@
       "review": "unreviewed"
     },
     {
-      "id": "https://doi.org/10.3389/fbael.2026.2057426",
-      "title": "Beyond laboratory performance: a circular-by-design roadmap for scalable biomass-derived carbon supercapacitors",
+      "id": "https://doi.org/10.1002/advs.79103",
+      "title": "Chemomechanically Coupled MOF Interphase for Stabilizing Zn Anodes in Aqueous Zinc Ion Batteries",
       "claim": "lithium battery separator electrolyte safety",
-      "url": "https://doi.org/10.3389/fbael.2026.2057426",
-      "source": "Frontiers in Batteries and Electrochemistry",
-      "sourceUrl": "https://doi.org/10.3389/fbael.2026.2057426",
-      "publishedAt": "2026-12-02",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "url": "https://doi.org/10.1002/advs.79103",
+      "source": "Advanced Science",
+      "sourceUrl": "https://doi.org/10.1002/advs.79103",
+      "publishedAt": "2026-12-03",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -383,6 +384,7 @@
         "solid-state",
         "separator",
         "electrolyte",
+        "anode",
         "current-collector",
         "bms",
         "thermal-management"
@@ -404,7 +406,7 @@
       "source": "RSC Sustainability",
       "sourceUrl": "https://doi.org/10.1039/d6su00552g",
       "publishedAt": "2027-01-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -443,7 +445,7 @@
       "source": "Physical Chemistry Chemical Physics",
       "sourceUrl": "https://doi.org/10.1039/d6cp03656b",
       "publishedAt": "2026-12-02",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "paper",
       "type": "paper",
       "entityIds": [
@@ -473,58 +475,50 @@
       "review": "unreviewed"
     },
     {
-      "id": "https://doi.org/10.3390/resources15120161",
-      "title": "Closing the Loop on Production Scrap: Environmental and Resource Benefits of Direct Scrap Recycling in NMC622 Lithium-Ion Battery Manufacturing",
-      "claim": "lithium ion battery recycling black mass hydrometallurgy direct recycling",
-      "url": "https://doi.org/10.3390/resources15120161",
-      "source": "Resources",
-      "sourceUrl": "https://doi.org/10.3390/resources15120161",
-      "publishedAt": "2026-12-01",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
-      "evidenceType": "paper",
-      "type": "paper",
-      "entityIds": [
-        "catl",
-        "brunp",
-        "gem",
-        "huayou",
-        "redwood",
-        "li-cycle",
-        "dry-electrode",
-        "recycling",
-        "battery-recycling",
-        "black-mass",
-        "hydrometallurgy",
-        "direct-regeneration"
-      ],
-      "topics": [
-        "recycling"
-      ],
-      "companies": [],
-      "technologyRoutes": [
-        "battery-recycling",
-        "black-mass",
-        "hydrometallurgy",
-        "direct-regeneration"
-      ],
-      "evidenceLevel": "medium",
-      "review": "unreviewed"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xMHRPcWVRTGQ3MDdueWtvMjRaUUpLd2ZvLWFkT1FfRzVaREs4NGZNWHlBWXZ4dFotTjhkS3cxQ0VrUmFPZndNZWVLZTh6d2EwU2NELUdWWEJLY2YtQnRhZ1Zpb0YyMmZFaVlDT08td3dLWXZqYTM40gF8QVVfeXFMUC1MbUJNdHR0SFR0NG5NWVYwSnF2aVMxUjVRZHdCRDZfTmk3UHZmUnNEV09aR0laaDdLMF9yVXJ6QVVUd3ZSVjBDbjhhUUdsbm1YYU9fQVpIekFfdVdQS0NEZWZHa0l4N0txTGhIcVBEY1NqR1k3VGs5NjNBMg?oc=5",
-      "title": "Ford starts U.S. battery cell production using Chinese tech amid geopolitical tensions - CNBC",
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcU9wUmUxVU5nVmhOUS1FQWc5S0xsem1LLTJJeFM1UXk3a1lIeFNlbU4yX2c4ODYwb3B4MW12bGRsOUpYWU5mbms5TUZIVkRQcEZUQl96emxWZ09fcElTdmVuNHNEclNIUGNlZHdLUGtNUTRoRENRbUNrMHZ3VDhTQ185WDBMTzdpUnZzNVJUNjZRbHdqVE9QNkc4MENRaDBR?oc=5",
+      "title": "Ford Starts US Battery Production Using CATL Technology - Mexico Business News",
       "claim": "CATL battery technology",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xMHRPcWVRTGQ3MDdueWtvMjRaUUpLd2ZvLWFkT1FfRzVaREs4NGZNWHlBWXZ4dFotTjhkS3cxQ0VrUmFPZndNZWVLZTh6d2EwU2NELUdWWEJLY2YtQnRhZ1Zpb0YyMmZFaVlDT08td3dLWXZqYTM40gF8QVVfeXFMUC1MbUJNdHR0SFR0NG5NWVYwSnF2aVMxUjVRZHdCRDZfTmk3UHZmUnNEV09aR0laaDdLMF9yVXJ6QVVUd3ZSVjBDbjhhUUdsbm1YYU9fQVpIekFfdVdQS0NEZWZHa0l4N0txTGhIcVBEY1NqR1k3VGs5NjNBMg?oc=5",
-      "source": "CNBC",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xMHRPcWVRTGQ3MDdueWtvMjRaUUpLd2ZvLWFkT1FfRzVaREs4NGZNWHlBWXZ4dFotTjhkS3cxQ0VrUmFPZndNZWVLZTh6d2EwU2NELUdWWEJLY2YtQnRhZ1Zpb0YyMmZFaVlDT08td3dLWXZqYTM40gF8QVVfeXFMUC1MbUJNdHR0SFR0NG5NWVYwSnF2aVMxUjVRZHdCRDZfTmk3UHZmUnNEV09aR0laaDdLMF9yVXJ6QVVUd3ZSVjBDbjhhUUdsbm1YYU9fQVpIekFfdVdQS0NEZWZHa0l4N0txTGhIcVBEY1NqR1k3VGs5NjNBMg?oc=5",
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcU9wUmUxVU5nVmhOUS1FQWc5S0xsem1LLTJJeFM1UXk3a1lIeFNlbU4yX2c4ODYwb3B4MW12bGRsOUpYWU5mbms5TUZIVkRQcEZUQl96emxWZ09fcElTdmVuNHNEclNIUGNlZHdLUGtNUTRoRENRbUNrMHZ3VDhTQ185WDBMTzdpUnZzNVJUNjZRbHdqVE9QNkc4MENRaDBR?oc=5",
+      "source": "Mexico Business News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcU9wUmUxVU5nVmhOUS1FQWc5S0xsem1LLTJJeFM1UXk3a1lIeFNlbU4yX2c4ODYwb3B4MW12bGRsOUpYWU5mbms5TUZIVkRQcEZUQl96emxWZ09fcElTdmVuNHNEclNIUGNlZHdLUGtNUTRoRENRbUNrMHZ3VDhTQ185WDBMTzdpUnZzNVJUNjZRbHdqVE9QNkc4MENRaDBR?oc=5",
+      "publishedAt": "2026-11-20T22:17:09.000Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
+        "catl",
+        "fast-charge",
+        "bms"
+      ],
+      "topics": [
+        "fast-charge",
+        "bms"
+      ],
+      "companies": [
         "catl"
       ],
-      "topics": [],
+      "technologyRoutes": [],
+      "evidenceLevel": "low",
+      "review": "unreviewed"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTjlGSF9FQkVKUXFIVlBsZnlOV1JTS0lleG5uWnpGcldNRllCdGgxXzRyN1ZvakxyZkxBWG1wOEE3R2t1SWJMOUY1T3M0SUVvUkhmTTJUTzNIa284aVdYTEFXWWxDaHlCTFJUZDg2ek5ud1FfY2I4ZXdPUmJ3RTNnR213?oc=5",
+      "title": "Ford ships first battery cells using CATL technology - Yahoo Finance",
+      "claim": "CATL battery technology",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTjlGSF9FQkVKUXFIVlBsZnlOV1JTS0lleG5uWnpGcldNRllCdGgxXzRyN1ZvakxyZkxBWG1wOEE3R2t1SWJMOUY1T3M0SUVvUkhmTTJUTzNIa284aVdYTEFXWWxDaHlCTFJUZDg2ek5ud1FfY2I4ZXdPUmJ3RTNnR213?oc=5",
+      "source": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTjlGSF9FQkVKUXFIVlBsZnlOV1JTS0lleG5uWnpGcldNRllCdGgxXzRyN1ZvakxyZkxBWG1wOEE3R2t1SWJMOUY1T3M0SUVvUkhmTTJUTzNIa284aVdYTEFXWWxDaHlCTFJUZDg2ek5ud1FfY2I4ZXdPUmJ3RTNnR213?oc=5",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
+      "evidenceType": "news",
+      "type": "news",
+      "entityIds": [
+        "catl",
+        "fast-charge"
+      ],
+      "topics": [
+        "fast-charge"
+      ],
       "companies": [
         "catl"
       ],
@@ -540,7 +534,7 @@
       "source": "Battery Technology",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVRUVllRdmtrSVdYYWE1QXRSdU5jb0NyNVNWSWQ5VENtWE9oU0lDMVhmTFh3NUhrODF6b0YwVkE2NTBsVVdRc2Vya1pMNm4xWFBSbmxIMVBYWW1FWmRrUHdCd2ZuMkNibGZKVGI1eDhDdVJrZW1nblpNNEF6Y215ZDRsbFFUV1NuRDEwUVhZOElJMXlEUkQ4anRrUjJKa0JnaWNiNFZBS0pNOW1aOW1peXlpWkxXUXNqU2psVmtrbjV6eUEyVXA3cUtn?oc=5",
       "publishedAt": "2026-08-05T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -564,6 +558,31 @@
       "review": "unreviewed"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjdiWGoydk1BSTJTN0dvd0Q1MGxBRGRaajZya2ZLdHVHSnE3RmZhVEdjMTZzQnZDdjZVT2kyU2toT1NUb0tBWXYyTkRBUHdMbU1mRlVRRUQ2MF9uNU95X3BDckkwa192YlI4S1pManZ2YzAzT1lSTWVURmhFYWlVc2hQeE84TjVaQTA0bEViRnZBenQ0Wm5TRUJCNWt1dXA5?oc=5",
+      "title": "Ford starts production of battery cells using CATL technology (F:NYSE) - Seeking Alpha",
+      "claim": "CATL battery technology",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjdiWGoydk1BSTJTN0dvd0Q1MGxBRGRaajZya2ZLdHVHSnE3RmZhVEdjMTZzQnZDdjZVT2kyU2toT1NUb0tBWXYyTkRBUHdMbU1mRlVRRUQ2MF9uNU95X3BDckkwa192YlI4S1pManZ2YzAzT1lSTWVURmhFYWlVc2hQeE84TjVaQTA0bEViRnZBenQ0Wm5TRUJCNWt1dXA5?oc=5",
+      "source": "Seeking Alpha",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjdiWGoydk1BSTJTN0dvd0Q1MGxBRGRaajZya2ZLdHVHSnE3RmZhVEdjMTZzQnZDdjZVT2kyU2toT1NUb0tBWXYyTkRBUHdMbU1mRlVRRUQ2MF9uNU95X3BDckkwa192YlI4S1pManZ2YzAzT1lSTWVURmhFYWlVc2hQeE84TjVaQTA0bEViRnZBenQ0Wm5TRUJCNWt1dXA5?oc=5",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
+      "evidenceType": "news",
+      "type": "news",
+      "entityIds": [
+        "catl",
+        "fast-charge"
+      ],
+      "topics": [
+        "fast-charge"
+      ],
+      "companies": [
+        "catl"
+      ],
+      "technologyRoutes": [],
+      "evidenceLevel": "low",
+      "review": "unreviewed"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTXo2S2ZIeTh6YTFoUTJnNVg3dE5MWlVEaXNtWmlDLUZYSERQWi02N3ZYQXBQYUpWRk1NbXZpXzMweXlaSm1DZHRiUkg3Wjk4ZWpaWWVQQ0RaSEVfNWlhaXJ5amJtRlZ1Z2ZXMjIwcjVxQmlUb1U3ak5ESXJ6WWhtOE9MVGxkRHRPRDcyWUMyZE5oOG1SaVlzOXpWd3Y1a2Jzbzh0Q3RoRmtyQk15?oc=5",
       "title": "CATL’s next-generation EV battery research focuses on lithium-air technology - Charged EVs",
       "claim": "CATL battery technology",
@@ -571,7 +590,32 @@
       "source": "Charged EVs",
       "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTXo2S2ZIeTh6YTFoUTJnNVg3dE5MWlVEaXNtWmlDLUZYSERQWi02N3ZYQXBQYUpWRk1NbXZpXzMweXlaSm1DZHRiUkg3Wjk4ZWpaWWVQQ0RaSEVfNWlhaXJ5amJtRlZ1Z2ZXMjIwcjVxQmlUb1U3ak5ESXJ6WWhtOE9MVGxkRHRPRDcyWUMyZE5oOG1SaVlzOXpWd3Y1a2Jzbzh0Q3RoRmtyQk15?oc=5",
       "publishedAt": "2026-06-16T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
+      "evidenceType": "news",
+      "type": "news",
+      "entityIds": [
+        "catl",
+        "fast-charge"
+      ],
+      "topics": [
+        "fast-charge"
+      ],
+      "companies": [
+        "catl"
+      ],
+      "technologyRoutes": [],
+      "evidenceLevel": "low",
+      "review": "unreviewed"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzdqRzZWSFVwaENhUVoxTHdkNXpUSFc0LV9EaEg4TFphX1JrSVFBTjNEUE9pWUFtLVN1bUpwcVRBd2swVzVweGUxN1Z5NVJkeFFGcVZvWUVRb0Z4ZnN3MUdyRFVXc21PNXpLLTBMcUQ0WFdzNmUwaGVJMmUtbDhZWlhXRUpSY2ZGXzFMODNUYlpjN1F0bl9FR2dZUGRxSkZRdW5IYUstSC1xLVhkYTBNN0JNMA?oc=5",
+      "title": "CATL Explores Lithium-Air Battery Technology to Advance Next-Generation Electric Vehicles - ELE Times",
+      "claim": "CATL battery technology",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzdqRzZWSFVwaENhUVoxTHdkNXpUSFc0LV9EaEg4TFphX1JrSVFBTjNEUE9pWUFtLVN1bUpwcVRBd2swVzVweGUxN1Z5NVJkeFFGcVZvWUVRb0Z4ZnN3MUdyRFVXc21PNXpLLTBMcUQ0WFdzNmUwaGVJMmUtbDhZWlhXRUpSY2ZGXzFMODNUYlpjN1F0bl9FR2dZUGRxSkZRdW5IYUstSC1xLVhkYTBNN0JNMA?oc=5",
+      "source": "ELE Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzdqRzZWSFVwaENhUVoxTHdkNXpUSFc0LV9EaEg4TFphX1JrSVFBTjNEUE9pWUFtLVN1bUpwcVRBd2swVzVweGUxN1Z5NVJkeFFGcVZvWUVRb0Z4ZnN3MUdyRFVXc21PNXpLLTBMcUQ0WFdzNmUwaGVJMmUtbDhZWlhXRUpSY2ZGXzFMODNUYlpjN1F0bl9FR2dZUGRxSkZRdW5IYUstSC1xLVhkYTBNN0JNMA?oc=5",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -596,7 +640,7 @@
       "source": "South China Morning Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbEppSEFfOU5wUG9zVWR2YzQ2bFR3UlNXRzRXN0g3WXFzazFyNE9xZ0NFc1JhSGhoY0ZxTVN4aGVvbm9vc1BDYVhsOElHeGJ0UW16dHZtUEtCM1JuMEdueGlTVHlteDRHaUxuVF9WWmNQUEE1MGRkOU05blZ5aDJ0Z0NWRHdncUxmUDMwU1pLY2N4TTNvNW5rRTRPSUlPNDVnRlo4dUhGNi0tSG05MFV6ckVqdUlic3U0Tk1hYlkwcnhZc2tUVWY5d1l0UF90a2PSAc8BQVVfeXFMUFptN3B3WVBlaG52WHRQdVVkbmpXc1NPVDNZR3hXQTgzRWNoLWlHSFE3ZGs5eTVaQVVZbDFyYWVCYmxVOGhuT1JqWjh0OHBfUFdLR25FSnB4dU1hcjdSRFFWQy15blhfWVZId3ZhLWR2STBFYkFJS19nRlRzaTF0QzNHNmx4dXZ3MzRwVWdKczl6YkdVX2NDbFAwY0U1WHFCRVdqcVlESnBJNXZYcmpnVlZCRk03OVphangwUDIwNHZkcS0zaFpoV1A2bThqUVZN?oc=5",
       "publishedAt": "2026-06-25T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -606,28 +650,6 @@
       "topics": [
         "fast-charge"
       ],
-      "companies": [
-        "catl"
-      ],
-      "technologyRoutes": [],
-      "evidenceLevel": "low",
-      "review": "unreviewed"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xUUV0VEUtTWIxRWZoUGNoRVhXb0VyeUgwQWxnUjNQWjNvalhEb0MzUkNhdktCN3NZRDJ6bEZnblBNVXNpdlh6QVFTVVh0Nm1EUEduSG5mZkxTeDVyZjR2ODVsenB5VlkwMDM5MlQtbFJLMW55S2pTdExn?oc=5",
-      "title": "How Does CATL’s 1,500 km Range Battery Work? - EV Magazine",
-      "claim": "CATL battery technology",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xUUV0VEUtTWIxRWZoUGNoRVhXb0VyeUgwQWxnUjNQWjNvalhEb0MzUkNhdktCN3NZRDJ6bEZnblBNVXNpdlh6QVFTVVh0Nm1EUEduSG5mZkxTeDVyZjR2ODVsenB5VlkwMDM5MlQtbFJLMW55S2pTdExn?oc=5",
-      "source": "EV Magazine",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xUUV0VEUtTWIxRWZoUGNoRVhXb0VyeUgwQWxnUjNQWjNvalhEb0MzUkNhdktCN3NZRDJ6bEZnblBNVXNpdlh6QVFTVVh0Nm1EUEduSG5mZkxTeDVyZjR2ODVsenB5VlkwMDM5MlQtbFJLMW55S2pTdExn?oc=5",
-      "publishedAt": "2026-04-22T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
-      "evidenceType": "news",
-      "type": "news",
-      "entityIds": [
-        "catl"
-      ],
-      "topics": [],
       "companies": [
         "catl"
       ],
@@ -643,66 +665,13 @@
       "source": "CnEVPost",
       "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeFZEcTR0enZJSlE2VkwzZHNxSTRZOXM2eDVxSjNTc2dGbVBYNnl5ekQydGNSMk1TdVRralJsU3hWWmw0NUczUnN6WU56aEhOajZkVXRRc0ZQcWRsdWt6dHZMNkE5TFpiS001SXBWQ180X2RxN21mdkVqcm9uR2tFNmlqWmduRGlnbWp1ZzU3RDZJR0drV0d2eHJKNF84eTg?oc=5",
       "publishedAt": "2026-12-02T02:10:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
         "catl",
         "fast-charge",
         "bms"
-      ],
-      "topics": [
-        "fast-charge"
-      ],
-      "companies": [
-        "catl"
-      ],
-      "technologyRoutes": [],
-      "evidenceLevel": "low",
-      "review": "unreviewed"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMDdiV0MtelctcnRwaGx5VmRkOU1zZGlJOWFuWmV2anFyTUFBN1d0UGRMQnd0SnFBWTJBWDJVVWxodmtuZzhhUmk3VlZUVXdUWkdJb0NyTUNtUkVLVnpVTVd0OVdLZG13RFV6Y1RNTmd0WGxxRl94Ni1WYlhCUTh2WDhhU0xoVXNsQndna1Riai1UcFBYRkJqdDhIaXhQRlh5NGhCaE9ucTBlVTczeXRTcEdicV9TWXo3Q1pkR2pTNVVJbzRQeGlDYVM5eGlJb2RoQlRSRXFSeW4?oc=5",
-      "title": "CATL Battery Innovations: 6 Technologies Explained - Battery Technology",
-      "claim": "CATL battery technology",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMDdiV0MtelctcnRwaGx5VmRkOU1zZGlJOWFuWmV2anFyTUFBN1d0UGRMQnd0SnFBWTJBWDJVVWxodmtuZzhhUmk3VlZUVXdUWkdJb0NyTUNtUkVLVnpVTVd0OVdLZG13RFV6Y1RNTmd0WGxxRl94Ni1WYlhCUTh2WDhhU0xoVXNsQndna1Riai1UcFBYRkJqdDhIaXhQRlh5NGhCaE9ucTBlVTczeXRTcEdicV9TWXo3Q1pkR2pTNVVJbzRQeGlDYVM5eGlJb2RoQlRSRXFSeW4?oc=5",
-      "source": "Battery Technology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMDdiV0MtelctcnRwaGx5VmRkOU1zZGlJOWFuWmV2anFyTUFBN1d0UGRMQnd0SnFBWTJBWDJVVWxodmtuZzhhUmk3VlZUVXdUWkdJb0NyTUNtUkVLVnpVTVd0OVdLZG13RFV6Y1RNTmd0WGxxRl94Ni1WYlhCUTh2WDhhU0xoVXNsQndna1Riai1UcFBYRkJqdDhIaXhQRlh5NGhCaE9ucTBlVTczeXRTcEdicV9TWXo3Q1pkR2pTNVVJbzRQeGlDYVM5eGlJb2RoQlRSRXFSeW4?oc=5",
-      "publishedAt": "2026-04-27T16:49:06.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
-      "evidenceType": "news",
-      "type": "news",
-      "entityIds": [
-        "catl",
-        "fast-charge",
-        "ctp-ctb"
-      ],
-      "topics": [
-        "fast-charge"
-      ],
-      "companies": [
-        "catl"
-      ],
-      "technologyRoutes": [
-        "ctp-ctb"
-      ],
-      "evidenceLevel": "low",
-      "review": "unreviewed"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1gtS2Q5dlhyNmpZLTVZSzBxNVNNMlNza0tHWGNzaVYtVmk2TEJfMFpsbE9VQW5DOXZaODk2dVd3Q29KS3BPOXM5TUNuTHBCcmVBeE5KZl9JWjh3THczVGNRMS12UlZ6YUdfVlk3TmZCUWVyT1BVV0ZVY1RHWHctNzljX01ERUV3ZnVrckh2eUhPS282M2Y3aVl6WkVEQ0p2QWc?oc=5",
-      "title": "CATL introduces 100kWh ’30#’ swappable battery for passenger cars - electrive.com",
-      "claim": "CATL battery technology",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1gtS2Q5dlhyNmpZLTVZSzBxNVNNMlNza0tHWGNzaVYtVmk2TEJfMFpsbE9VQW5DOXZaODk2dVd3Q29KS3BPOXM5TUNuTHBCcmVBeE5KZl9JWjh3THczVGNRMS12UlZ6YUdfVlk3TmZCUWVyT1BVV0ZVY1RHWHctNzljX01ERUV3ZnVrckh2eUhPS282M2Y3aVl6WkVEQ0p2QWc?oc=5",
-      "source": "electrive.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1gtS2Q5dlhyNmpZLTVZSzBxNVNNMlNza0tHWGNzaVYtVmk2TEJfMFpsbE9VQW5DOXZaODk2dVd3Q29KS3BPOXM5TUNuTHBCcmVBeE5KZl9JWjh3THczVGNRMS12UlZ6YUdfVlk3TmZCUWVyT1BVV0ZVY1RHWHctNzljX01ERUV3ZnVrckh2eUhPS282M2Y3aVl6WkVEQ0p2QWc?oc=5",
-      "publishedAt": "2026-11-27T14:30:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
-      "evidenceType": "news",
-      "type": "news",
-      "entityIds": [
-        "catl",
-        "fast-charge"
       ],
       "topics": [
         "fast-charge"
@@ -722,7 +691,7 @@
       "source": "Recharge News",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR2w1ektWOVBMYUE0N3RhaGV4R2pqcVF2ZG5pVl9DOHpCenN5V21ZUUkxSlIzdDl4U3JiOUwwSUhXQU0xSF93azFDMVNLeU8tQVM1dUpEOE5LYThJRTMxMnNSWHMwTndsWTRCS0ZtZ0NVX2QxTlJCSTI4ZzJ5UTZjRnBSU2RoajUyemRrZHI0MGtBUUVMMGtPX3VfR0F3MzNVUDUxcDM0T3ZjUkVwazRRc0NFYTBJeGNRT2FpdFlKN0dETUp0VzV6Vg?oc=5",
       "publishedAt": "2026-12-01T16:50:26.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -752,7 +721,7 @@
       "source": "electrive.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnZVendyTFF0Rm5wUnlBejdBal9RZ3lnZ2VvRTR1c0RCeFI5RWxfQXZwT0FkOXBmTF9US2J5Xy1IVFhZcnpLWk9admxjSTRoLWdEbG5qaGRHeUxtanFFVlo2YUFIZFBCdF92bndET3NrNHpWanBscTBaQnJ6TTNjeEJYbFlad1BmYWdZbUp2a3pjZHAxbFF1V3h0dE8?oc=5",
       "publishedAt": "2026-02-09T08:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -776,36 +745,6 @@
       ],
       "technologyRoutes": [
         "ctp-ctb",
-        "sodium-hard-carbon"
-      ],
-      "evidenceLevel": "low",
-      "review": "unreviewed"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGNKbS05ZUVmdDJ0aHp4Z041ZlBqZEdBbHlsVE05bEsxd3BfRm1qeVdsVWhtV3ZUMFJsNFdTOUZFdHFqaXREa2cxSFcwbFZzcEJHQmtkU1o5NmdwaFp0S0NRSFJIbDE1cUg0eDE4aEJIYVY1TU1HTk9Rd3JSZEwwNWlTeTdnUmpBM09CUQ?oc=5",
-      "title": "BYD says it has developed sodium batteries with cycle life up to 10,000 - CnEVPost",
-      "claim": "BYD blade battery sodium ion",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGNKbS05ZUVmdDJ0aHp4Z041ZlBqZEdBbHlsVE05bEsxd3BfRm1qeVdsVWhtV3ZUMFJsNFdTOUZFdHFqaXREa2cxSFcwbFZzcEJHQmtkU1o5NmdwaFp0S0NRSFJIbDE1cUg0eDE4aEJIYVY1TU1HTk9Rd3JSZEwwNWlTeTdnUmpBM09CUQ?oc=5",
-      "source": "CnEVPost",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGNKbS05ZUVmdDJ0aHp4Z041ZlBqZEdBbHlsVE05bEsxd3BfRm1qeVdsVWhtV3ZUMFJsNFdTOUZFdHFqaXREa2cxSFcwbFZzcEJHQmtkU1o5NmdwaFp0S0NRSFJIbDE1cUg0eDE4aEJIYVY1TU1HTk9Rd3JSZEwwNWlTeTdnUmpBM09CUQ?oc=5",
-      "publishedAt": "2026-02-08T08:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
-      "evidenceType": "news",
-      "type": "news",
-      "entityIds": [
-        "byd",
-        "fast-charge",
-        "sodium-ion",
-        "sodium-hard-carbon"
-      ],
-      "topics": [
-        "fast-charge",
-        "sodium-ion"
-      ],
-      "companies": [
-        "byd"
-      ],
-      "technologyRoutes": [
         "sodium-hard-carbon"
       ],
       "evidenceLevel": "low",
@@ -819,7 +758,7 @@
       "source": "Asia Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3JJWllEeUV5cl9rUm9GQXhlVDJaWW1hM0hGQi1KSEZyLUlLSWl6Yl9BOXN2M2hQY3UySmhtRkdZd3RoSVVkNnlUbU5uMjJ5THgzdGxTTkJpd05sa2kzajRFcFE4eUh5by02NFlKNWF3V3FvSkFmMnRyY0RFMUhtOW1HOUZobTNkSEo5a244amFRdHF5eUJvY2l3?oc=5",
       "publishedAt": "2026-07-01T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -842,48 +781,14 @@
       "review": "unreviewed"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUNHcXIwcS1NZDUtaF9kUFFianBreWt1UGpFTzBYbE84Q1YwVUNQb3h1cjFkclo4YXowZ0JITGpFM0FfSDRzeWNNSUZhaHM4TFVvTG9CXzBPUkNwaVZrc0lTR09qcm1aOWpZQVdGaTRheWhkMU96Wk9YRjV1YXVFbU1YWEltS1lLemo3X3Q4OUdGc2NJbDRz?oc=5",
-      "title": "BYD’s chief scientist says solid-state EV batteries hit a ‘critical stage,’ but there’s more to it - Electrek",
+      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkN0aS1HcmQxVWtqQXJ2eUdFZURDbzltY0JweXdXMFJlcEhWTzU2VDhjQ1BGOG1GWEdtVHBtUEE1cmtxMG0wTUUxY0UwemR3RzEyYzgtMEt2VE1pNTdhY1l4ZDBmSjJBcUFmdDVGUEtIMHNLczY2TzNac1FHdG9KTUFR?oc=5",
+      "title": "CATL is launching sodium-ion batteries in EVs in 2026, aiming for 370+ miles range - Electrek",
       "claim": "BYD blade battery sodium ion",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUNHcXIwcS1NZDUtaF9kUFFianBreWt1UGpFTzBYbE84Q1YwVUNQb3h1cjFkclo4YXowZ0JITGpFM0FfSDRzeWNNSUZhaHM4TFVvTG9CXzBPUkNwaVZrc0lTR09qcm1aOWpZQVdGaTRheWhkMU96Wk9YRjV1YXVFbU1YWEltS1lLemo3X3Q4OUdGc2NJbDRz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkN0aS1HcmQxVWtqQXJ2eUdFZURDbzltY0JweXdXMFJlcEhWTzU2VDhjQ1BGOG1GWEdtVHBtUEE1cmtxMG0wTUUxY0UwemR3RzEyYzgtMEt2VE1pNTdhY1l4ZDBmSjJBcUFmdDVGUEtIMHNLczY2TzNac1FHdG9KTUFR?oc=5",
       "source": "Electrek",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUNHcXIwcS1NZDUtaF9kUFFianBreWt1UGpFTzBYbE84Q1YwVUNQb3h1cjFkclo4YXowZ0JITGpFM0FfSDRzeWNNSUZhaHM4TFVvTG9CXzBPUkNwaVZrc0lTR09qcm1aOWpZQVdGaTRheWhkMU96Wk9YRjV1YXVFbU1YWEltS1lLemo3X3Q4OUdGc2NJbDRz?oc=5",
-      "publishedAt": "2026-04-08T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
-      "evidenceType": "news",
-      "type": "news",
-      "entityIds": [
-        "byd",
-        "lg-energy",
-        "fast-charge",
-        "sodium-ion",
-        "solid-state",
-        "electrolyte",
-        "sodium-hard-carbon"
-      ],
-      "topics": [
-        "fast-charge",
-        "sodium-ion",
-        "solid-state"
-      ],
-      "companies": [
-        "byd"
-      ],
-      "technologyRoutes": [
-        "sodium-hard-carbon"
-      ],
-      "evidenceLevel": "low",
-      "review": "unreviewed"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXBlR2U2Ml8tWXZkQW45dXJ4Wjd6SEtuUFJzTXprS0hhRGI4N0hVNloxcEhhR0RRWlF1TDlyT2lMTV9yclhHVTVNekJ2Z0RZTVlmYTJ1cWNlXzJ1WkZkR09YejN6d2wyTlFaWHNualNyeGk5QWQtZEFPaUNZaDE5djE2RWNpN0tCN2EyWEUxSmhvcU1LSWM4MVp5X1lvMkEwbGliRmkwUEo?oc=5",
-      "title": "CATL Announces New 932-Mile Range Battery Amid Product Offensive to BYD - eletric-vehicles.com",
-      "claim": "BYD blade battery sodium ion",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXBlR2U2Ml8tWXZkQW45dXJ4Wjd6SEtuUFJzTXprS0hhRGI4N0hVNloxcEhhR0RRWlF1TDlyT2lMTV9yclhHVTVNekJ2Z0RZTVlmYTJ1cWNlXzJ1WkZkR09YejN6d2wyTlFaWHNualNyeGk5QWQtZEFPaUNZaDE5djE2RWNpN0tCN2EyWEUxSmhvcU1LSWM4MVp5X1lvMkEwbGliRmkwUEo?oc=5",
-      "source": "eletric-vehicles.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXBlR2U2Ml8tWXZkQW45dXJ4Wjd6SEtuUFJzTXprS0hhRGI4N0hVNloxcEhhR0RRWlF1TDlyT2lMTV9yclhHVTVNekJ2Z0RZTVlmYTJ1cWNlXzJ1WkZkR09YejN6d2wyTlFaWHNualNyeGk5QWQtZEFPaUNZaDE5djE2RWNpN0tCN2EyWEUxSmhvcU1LSWM4MVp5X1lvMkEwbGliRmkwUEo?oc=5",
-      "publishedAt": "2026-04-21T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkN0aS1HcmQxVWtqQXJ2eUdFZURDbzltY0JweXdXMFJlcEhWTzU2VDhjQ1BGOG1GWEdtVHBtUEE1cmtxMG0wTUUxY0UwemR3RzEyYzgtMEt2VE1pNTdhY1l4ZDBmSjJBcUFmdDVGUEtIMHNLczY2TzNac1FHdG9KTUFR?oc=5",
+      "publishedAt": "2026-04-22T07:00:00.000Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -891,11 +796,13 @@
         "byd",
         "fast-charge",
         "sodium-ion",
+        "bms",
         "sodium-hard-carbon"
       ],
       "topics": [
         "fast-charge",
-        "sodium-ion"
+        "sodium-ion",
+        "bms"
       ],
       "companies": [
         "catl",
@@ -915,7 +822,7 @@
       "source": "CleanTechnica",
       "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYmVhc19CQmhQSHlnT0ZGMmllZ3BQaTlXbVF6ek9IV2k0S3dBSjRUZmlvbEhpRlB4QXhycUJ6UzBsMnRDbzQzWjlzWENYS3o5TUhCd1VBSWRadXVKeVRQc2JMM0JmX3RNMjNxWllBZDdET1BGYVh1TWxuaU9PcWpyWXhrNmpfOVVzN2Y3X2NZMkNtdzM1alQwZnRKU3NPNDg?oc=5",
       "publishedAt": "2026-06-11T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -946,7 +853,7 @@
       "source": "www.bestmag.co.uk",
       "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4aWpvMERyOGVJLWo0c3h5NXFrUkExbUJQNWZOcVBPTHNXVmxWMGRObWtjVmFoQ2NEa2szSV9JSUdiNU9RSFZhUklNMzZ1Z2poOTl0QUZqNm9TSDJwaWRESmRhaFBiMjN4RlBHQnEyZGVNeUF0dW53RGhuaw?oc=5",
       "publishedAt": "2026-02-10T08:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -972,6 +879,67 @@
       "review": "unreviewed"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeFpNWUJDM3pwMHVyS0dVY3V2ZVhjMzhicGhocVB1S1hSNXhlMXMtcDBzdDVXTkJqT2VRcGZ5ekdRNTloTWk3MjN1VW5TaWNYcmNMUTFoaFloamNKQ1I3Y0VFWUJSQjYxMGoyc1VCdG5vbmcwY1VNWUVEa29WS2RhclZDNjFEWFk?oc=5",
+      "title": "BYD launches sodium-ion grid-scale BESS product - Energy-Storage.News",
+      "claim": "BYD blade battery sodium ion",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeFpNWUJDM3pwMHVyS0dVY3V2ZVhjMzhicGhocVB1S1hSNXhlMXMtcDBzdDVXTkJqT2VRcGZ5ekdRNTloTWk3MjN1VW5TaWNYcmNMUTFoaFloamNKQ1I3Y0VFWUJSQjYxMGoyc1VCdG5vbmcwY1VNWUVEa29WS2RhclZDNjFEWFk?oc=5",
+      "source": "Energy-Storage.News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeFpNWUJDM3pwMHVyS0dVY3V2ZVhjMzhicGhocVB1S1hSNXhlMXMtcDBzdDVXTkJqT2VRcGZ5ekdRNTloTWk3MjN1VW5TaWNYcmNMUTFoaFloamNKQ1I3Y0VFWUJSQjYxMGoyc1VCdG5vbmcwY1VNWUVEa29WS2RhclZDNjFEWFk?oc=5",
+      "publishedAt": "2024-11-27T08:00:00.000Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
+      "evidenceType": "news",
+      "type": "news",
+      "entityIds": [
+        "catl",
+        "byd",
+        "fast-charge",
+        "sodium-ion",
+        "sodium-hard-carbon"
+      ],
+      "topics": [
+        "fast-charge",
+        "sodium-ion"
+      ],
+      "companies": [
+        "byd"
+      ],
+      "technologyRoutes": [
+        "sodium-hard-carbon"
+      ],
+      "evidenceLevel": "low",
+      "review": "unreviewed"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fNzZXWVhFb25lSkhIamEwRm1NNnVzMXZRTUhqb0s2cS05R3Ryd2JEOUtoQzFUbU5PcXBUWEdxUDNyaS1Da0gzcUZfbkxJV3dPMmlPQmhocl9kWU5PcVNmMjk3elRFWThZelU3aTBILWhnREdHdEdj?oc=5",
+      "title": "How EV batteries, from lithium ion to solid state, are evolving - Automotive News",
+      "claim": "BYD blade battery sodium ion",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fNzZXWVhFb25lSkhIamEwRm1NNnVzMXZRTUhqb0s2cS05R3Ryd2JEOUtoQzFUbU5PcXBUWEdxUDNyaS1Da0gzcUZfbkxJV3dPMmlPQmhocl9kWU5PcVNmMjk3elRFWThZelU3aTBILWhnREdHdEdj?oc=5",
+      "source": "Automotive News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fNzZXWVhFb25lSkhIamEwRm1NNnVzMXZRTUhqb0s2cS05R3Ryd2JEOUtoQzFUbU5PcXBUWEdxUDNyaS1Da0gzcUZfbkxJV3dPMmlPQmhocl9kWU5PcVNmMjk3elRFWThZelU3aTBILWhnREdHdEdj?oc=5",
+      "publishedAt": "2026-06-21T07:00:00.000Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
+      "evidenceType": "news",
+      "type": "news",
+      "entityIds": [
+        "byd",
+        "sodium-ion",
+        "solid-state",
+        "sodium-hard-carbon"
+      ],
+      "topics": [
+        "sodium-ion",
+        "solid-state"
+      ],
+      "companies": [
+        "byd"
+      ],
+      "technologyRoutes": [
+        "sodium-hard-carbon"
+      ],
+      "evidenceLevel": "low",
+      "review": "unreviewed"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWh1SlpHbEhmelMwYWpaYzVYOTd3WWtpLVhfeTNXVjUtTkRabXlodVc5NkRqOWVoNHd1UnR3dE9XcnRQeTM0WTVhSk9VWkMta1dqc1NVQzZWWk8yTG1WLWxVSk0zSDlTYXBqNTdLZWxfNlZsYzMtVzlJbDZKOG1YZDM4QWJFR3hKS0NzREY2UmNZc3M?oc=5",
       "title": "Tesla confirms that it finally solved its 4680 battery’s dry cathode process - Teslarati",
       "claim": "Tesla 4680 dry electrode battery",
@@ -979,7 +947,7 @@
       "source": "Teslarati",
       "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWh1SlpHbEhmelMwYWpaYzVYOTd3WWtpLVhfeTNXVjUtTkRabXlodVc5NkRqOWVoNHd1UnR3dE9XcnRQeTM0WTVhSk9VWkMta1dqc1NVQzZWWk8yTG1WLWxVSk0zSDlTYXBqNTdLZWxfNlZsYzMtVzlJbDZKOG1YZDM4QWJFR3hKS0NzREY2UmNZc3M?oc=5",
       "publishedAt": "2026-01-30T08:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -1011,7 +979,7 @@
       "source": "BASENOR - Tesla Accessories",
       "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSk1CZng5MFlFM0NTRjFDbzd2UkQ1SV9RaTA1d3hmLTFJYS1IcE1zaFJxeEs5Y2h6aEtOcjkweU9oWW82X21xWDJieTVPRzV0N0hZdXhUQlR6ME9PVnNzaUZYSk9TN2x3SkM1UUM1d1dVeUtCeG9hWXhxYnJJTGpubXFfVEpIRFMtMU9URzNCZUhEX0xaYWZXMzhzTHNTZUdj?oc=5",
       "publishedAt": "2026-07-07T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -1041,7 +1009,7 @@
       "source": "BGR",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb2JQdnJJdk5JM0tONWtSdFZjV1MzMTV3Y0I3RDgxUzR0bmVLa2dNMncydm9WTWZFTmYtdmUxOGI1S2FxczRvTldHZldjZWtfaU5EeUdXS0lnVzVBeTdkZmZOZFVOMFA0NmhveFhUeFdGQWRLaklfUHhQWU5pdExmOGM4bDY3MzJYMENF?oc=5",
       "publishedAt": "2026-11-14T08:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -1071,7 +1039,7 @@
       "source": "Electrek",
       "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOUJxZXpMUnVFZ3h4T0w0bms4VDhKRUxSa0kzSnIwZ2ZIeXYzVm1QcjJQaVh0Y3JZM2swdHJYZk1DMEZIdnljSUJsRm1scDZuYU4zSkUxRUNhR2JpREhBS1VLUkgxSnEtcjFacGV2a3h5SUNIeWxKUE5DVy1JX0VCcTIxcnRUUndwclVoc0lQem15SUdtbHJQQ2JhZU1HZ3Bi?oc=5",
       "publishedAt": "2026-05-07T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -1103,67 +1071,7 @@
       "source": "Tech Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX2lKV0lZV1kxUkdiaFZ6eWt3U0NtY2RwVTlvelhSVldNRzhRWFdWYkgxelJGdUJoMmtXUHZ1UEx2YXNNU19mLWFlNzlJQWdWT1JnSExsaUJ5cmtuOFFrZmwtQmlsRVozZU1xOTM0RnNRekVaOWtpWFRFZzZyeWVaUllRN0FNV0s2dE51RGt4UTRtTEdFMXdNZ3YtQUFsc1YxOWZkazlVaTd5S1NVaHNEel9CV2VkSE9kS2dXUDEtWkxrQQ?oc=5",
       "publishedAt": "2026-07-09T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
-      "evidenceType": "news",
-      "type": "news",
-      "entityIds": [
-        "tesla",
-        "fast-charge",
-        "dry-electrode",
-        "4680"
-      ],
-      "topics": [
-        "fast-charge",
-        "dry-electrode"
-      ],
-      "companies": [
-        "tesla"
-      ],
-      "technologyRoutes": [
-        "4680"
-      ],
-      "evidenceLevel": "low",
-      "review": "unreviewed"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmNGbHpzVGt4b1YydzhJU2VXWEY2VlJMX2E4Y2RQWGJIaVBzSTNQZ2d6b05FZTV2cE5Yb2ZydUlqa2plQUdJVGFVaWtoOUF1RV9mcFRQMlgxYUlZYmloajJscXZrNS0yZ3FNVl9mdl9yUnpHdE5wbHF6WXhEcHBIMGxmcDNHUWQ4dmNyaUFORUFlX0w2V0hCWGNFYkd1ZDFBZzl4eko5bFEyZlJ6c09R?oc=5",
-      "title": "Elon Musk says Tesla has solved dry electrode battery manufacturing at scale - Drive Tesla Canada",
-      "claim": "Tesla 4680 dry electrode battery",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmNGbHpzVGt4b1YydzhJU2VXWEY2VlJMX2E4Y2RQWGJIaVBzSTNQZ2d6b05FZTV2cE5Yb2ZydUlqa2plQUdJVGFVaWtoOUF1RV9mcFRQMlgxYUlZYmloajJscXZrNS0yZ3FNVl9mdl9yUnpHdE5wbHF6WXhEcHBIMGxmcDNHUWQ4dmNyaUFORUFlX0w2V0hCWGNFYkd1ZDFBZzl4eko5bFEyZlJ6c09R?oc=5",
-      "source": "Drive Tesla Canada",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmNGbHpzVGt4b1YydzhJU2VXWEY2VlJMX2E4Y2RQWGJIaVBzSTNQZ2d6b05FZTV2cE5Yb2ZydUlqa2plQUdJVGFVaWtoOUF1RV9mcFRQMlgxYUlZYmloajJscXZrNS0yZ3FNVl9mdl9yUnpHdE5wbHF6WXhEcHBIMGxmcDNHUWQ4dmNyaUFORUFlX0w2V0hCWGNFYkd1ZDFBZzl4eko5bFEyZlJ6c09R?oc=5",
-      "publishedAt": "2026-02-02T08:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
-      "evidenceType": "news",
-      "type": "news",
-      "entityIds": [
-        "tesla",
-        "fast-charge",
-        "dry-electrode",
-        "4680"
-      ],
-      "topics": [
-        "fast-charge",
-        "dry-electrode"
-      ],
-      "companies": [
-        "tesla"
-      ],
-      "technologyRoutes": [
-        "4680"
-      ],
-      "evidenceLevel": "high",
-      "review": "unreviewed"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFJVX3AxdEhHSkRxdXZqeW96ZjJHVGhHYU54bEh3VW1nVFdWUVlrNEtuYWltNjB4MVBSU1g0NE0tRDJGZFJDbWVfaE9VcUlkRkc2WDZLMGFDRDlGOVUzdG95dlVvQ1FtNDY3VlQyNzF3cHVMSThmU24yTVNIMy01RnNFWFpRdkhlTHpLOHNoUHItX25ybkNHUnlrVQ?oc=5",
-      "title": "U-turn: Tesla reinstalls its own 4680 cells in the Model Y - electrive.com",
-      "claim": "Tesla 4680 dry electrode battery",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFJVX3AxdEhHSkRxdXZqeW96ZjJHVGhHYU54bEh3VW1nVFdWUVlrNEtuYWltNjB4MVBSU1g0NE0tRDJGZFJDbWVfaE9VcUlkRkc2WDZLMGFDRDlGOVUzdG95dlVvQ1FtNDY3VlQyNzF3cHVMSThmU24yTVNIMy01RnNFWFpRdkhlTHpLOHNoUHItX25ybkNHUnlrVQ?oc=5",
-      "source": "electrive.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFJVX3AxdEhHSkRxdXZqeW96ZjJHVGhHYU54bEh3VW1nVFdWUVlrNEtuYWltNjB4MVBSU1g0NE0tRDJGZFJDbWVfaE9VcUlkRkc2WDZLMGFDRDlGOVUzdG95dlVvQ1FtNDY3VlQyNzF3cHVMSThmU24yTVNIMy01RnNFWFpRdkhlTHpLOHNoUHItX25ybkNHUnlrVQ?oc=5",
-      "publishedAt": "2026-01-29T08:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -1193,7 +1101,7 @@
       "source": "The Driven",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTGtweW0tdHZYcmh2VWxaZF9RNDFzY3RIYkZnVk4zeEVFbW9iM0djVldtT0FVQ0lKVkFCMkVWcmNDSXBFTHN0X05WU1ZXUjlfc1lGNUl3N2lkYUNjVmtnN0toYkRUd19WaExqWDRrZXRScVdXQkFYT2xRZUc2OTBaWFJHUmFNMUdqSWpKZ3lyS0lIdVM1bGo3VTZTX25ON3ZWeUZ1aEJOU0g0RllBZUowdE1aSEkyUQ?oc=5",
       "publishedAt": "2026-05-27T07:00:00.000Z",
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "news",
       "type": "news",
       "entityIds": [
@@ -1218,6 +1126,66 @@
       "review": "unreviewed"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFJVX3AxdEhHSkRxdXZqeW96ZjJHVGhHYU54bEh3VW1nVFdWUVlrNEtuYWltNjB4MVBSU1g0NE0tRDJGZFJDbWVfaE9VcUlkRkc2WDZLMGFDRDlGOVUzdG95dlVvQ1FtNDY3VlQyNzF3cHVMSThmU24yTVNIMy01RnNFWFpRdkhlTHpLOHNoUHItX25ybkNHUnlrVQ?oc=5",
+      "title": "U-turn: Tesla reinstalls its own 4680 cells in the Model Y - electrive.com",
+      "claim": "Tesla 4680 dry electrode battery",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFJVX3AxdEhHSkRxdXZqeW96ZjJHVGhHYU54bEh3VW1nVFdWUVlrNEtuYWltNjB4MVBSU1g0NE0tRDJGZFJDbWVfaE9VcUlkRkc2WDZLMGFDRDlGOVUzdG95dlVvQ1FtNDY3VlQyNzF3cHVMSThmU24yTVNIMy01RnNFWFpRdkhlTHpLOHNoUHItX25ybkNHUnlrVQ?oc=5",
+      "source": "electrive.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFJVX3AxdEhHSkRxdXZqeW96ZjJHVGhHYU54bEh3VW1nVFdWUVlrNEtuYWltNjB4MVBSU1g0NE0tRDJGZFJDbWVfaE9VcUlkRkc2WDZLMGFDRDlGOVUzdG95dlVvQ1FtNDY3VlQyNzF3cHVMSThmU24yTVNIMy01RnNFWFpRdkhlTHpLOHNoUHItX25ybkNHUnlrVQ?oc=5",
+      "publishedAt": "2026-01-29T08:00:00.000Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
+      "evidenceType": "news",
+      "type": "news",
+      "entityIds": [
+        "tesla",
+        "fast-charge",
+        "dry-electrode",
+        "4680"
+      ],
+      "topics": [
+        "fast-charge",
+        "dry-electrode"
+      ],
+      "companies": [
+        "tesla"
+      ],
+      "technologyRoutes": [
+        "4680"
+      ],
+      "evidenceLevel": "low",
+      "review": "unreviewed"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmNGbHpzVGt4b1YydzhJU2VXWEY2VlJMX2E4Y2RQWGJIaVBzSTNQZ2d6b05FZTV2cE5Yb2ZydUlqa2plQUdJVGFVaWtoOUF1RV9mcFRQMlgxYUlZYmloajJscXZrNS0yZ3FNVl9mdl9yUnpHdE5wbHF6WXhEcHBIMGxmcDNHUWQ4dmNyaUFORUFlX0w2V0hCWGNFYkd1ZDFBZzl4eko5bFEyZlJ6c09R?oc=5",
+      "title": "Elon Musk says Tesla has solved dry electrode battery manufacturing at scale - Drive Tesla Canada",
+      "claim": "Tesla 4680 dry electrode battery",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmNGbHpzVGt4b1YydzhJU2VXWEY2VlJMX2E4Y2RQWGJIaVBzSTNQZ2d6b05FZTV2cE5Yb2ZydUlqa2plQUdJVGFVaWtoOUF1RV9mcFRQMlgxYUlZYmloajJscXZrNS0yZ3FNVl9mdl9yUnpHdE5wbHF6WXhEcHBIMGxmcDNHUWQ4dmNyaUFORUFlX0w2V0hCWGNFYkd1ZDFBZzl4eko5bFEyZlJ6c09R?oc=5",
+      "source": "Drive Tesla Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmNGbHpzVGt4b1YydzhJU2VXWEY2VlJMX2E4Y2RQWGJIaVBzSTNQZ2d6b05FZTV2cE5Yb2ZydUlqa2plQUdJVGFVaWtoOUF1RV9mcFRQMlgxYUlZYmloajJscXZrNS0yZ3FNVl9mdl9yUnpHdE5wbHF6WXhEcHBIMGxmcDNHUWQ4dmNyaUFORUFlX0w2V0hCWGNFYkd1ZDFBZzl4eko5bFEyZlJ6c09R?oc=5",
+      "publishedAt": "2026-02-02T08:00:00.000Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
+      "evidenceType": "news",
+      "type": "news",
+      "entityIds": [
+        "tesla",
+        "fast-charge",
+        "dry-electrode",
+        "4680"
+      ],
+      "topics": [
+        "fast-charge",
+        "dry-electrode"
+      ],
+      "companies": [
+        "tesla"
+      ],
+      "technologyRoutes": [
+        "4680"
+      ],
+      "evidenceLevel": "high",
+      "review": "unreviewed"
+    },
+    {
       "id": "https://www.youtube.com/results?search_query=lithium%20ion%20battery%20mechanism%20explained",
       "title": "YouTube search: lithium ion battery mechanism explained",
       "claim": "lithium ion battery mechanism explained",
@@ -1225,7 +1193,7 @@
       "source": "YouTube search",
       "sourceUrl": "https://www.youtube.com/results?search_query=lithium%20ion%20battery%20mechanism%20explained",
       "publishedAt": null,
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "video",
       "type": "video",
       "entityIds": [],
@@ -1243,7 +1211,7 @@
       "source": "YouTube search",
       "sourceUrl": "https://www.youtube.com/results?search_query=CATL%20BYD%20Tesla%20battery%20technology",
       "publishedAt": null,
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "video",
       "type": "video",
       "entityIds": [
@@ -1269,7 +1237,7 @@
       "source": "YouTube search",
       "sourceUrl": "https://www.youtube.com/results?search_query=sodium%20ion%20battery%20explained",
       "publishedAt": null,
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "video",
       "type": "video",
       "entityIds": [
@@ -1294,7 +1262,7 @@
       "source": "YouTube search",
       "sourceUrl": "https://www.youtube.com/results?search_query=solid%20state%20battery%20latest",
       "publishedAt": null,
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "video",
       "type": "video",
       "entityIds": [
@@ -1316,7 +1284,7 @@
       "source": "YouTube search",
       "sourceUrl": "https://www.youtube.com/results?search_query=lithium%20ion%20battery%20recycling%20process%20black%20mass",
       "publishedAt": null,
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "video",
       "type": "video",
       "entityIds": [
@@ -1349,7 +1317,7 @@
       "source": "Google Patents search",
       "sourceUrl": "https://patents.google.com/?q=(CATL%20fast%20charging%20battery%20electrode%20electrolyte)",
       "publishedAt": null,
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "patent",
       "type": "patent-search",
       "entityIds": [
@@ -1379,7 +1347,7 @@
       "source": "Google Patents search",
       "sourceUrl": "https://patents.google.com/?q=(BYD%20blade%20battery%20pack%20thermal%20safety)",
       "publishedAt": null,
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "patent",
       "type": "patent-search",
       "entityIds": [
@@ -1407,7 +1375,7 @@
       "source": "Google Patents search",
       "sourceUrl": "https://patents.google.com/?q=(Tesla%20dry%20electrode%204680%20battery)",
       "publishedAt": null,
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "patent",
       "type": "patent-search",
       "entityIds": [
@@ -1435,7 +1403,7 @@
       "source": "Google Patents search",
       "sourceUrl": "https://patents.google.com/?q=(sodium%20ion%20battery%20hard%20carbon%20electrolyte)",
       "publishedAt": null,
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "patent",
       "type": "patent-search",
       "entityIds": [
@@ -1465,7 +1433,7 @@
       "source": "Google Patents search",
       "sourceUrl": "https://patents.google.com/?q=(battery%20recycling%20black%20mass%20hydrometallurgy%20direct%20regeneration)",
       "publishedAt": null,
-      "collectedAt": "2026-12-03T21:32:29.003Z",
+      "collectedAt": "2026-12-04T11:02:48.645Z",
       "evidenceType": "patent",
       "type": "patent-search",
       "entityIds": [
