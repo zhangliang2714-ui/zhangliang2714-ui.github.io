@@ -4,7 +4,7 @@
     "url": "https://doi.org/10.32604/ee.2026.076567",
     "source": "Energy Engineering",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "lithium ion battery fast charging mechanism",
     "type": "paper",
     "review": "unreviewed",
@@ -26,7 +26,7 @@
     "url": "https://doi.org/10.1039/d6dd00489j",
     "source": "Digital Discovery",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "lithium ion battery fast charging mechanism",
     "type": "paper",
     "review": "unreviewed",
@@ -48,7 +48,7 @@
     "url": "https://doi.org/10.1039/d6fd00090h",
     "source": "Faraday Discussions",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "lithium ion battery fast charging mechanism",
     "type": "paper",
     "review": "unreviewed",
@@ -74,7 +74,7 @@
     "url": "https://doi.org/10.5829/ije.2027.40.02b.03",
     "source": "International Journal of Engineering",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "lithium ion battery fast charging mechanism",
     "type": "paper",
     "review": "unreviewed",
@@ -103,7 +103,7 @@
     "url": "https://doi.org/10.52293/wes.1206.1103",
     "source": "Water and Environmental Sustainability",
     "publishedAt": "2027-03-30",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "sodium ion battery hard carbon review",
     "type": "paper",
     "review": "unreviewed",
@@ -129,7 +129,7 @@
     "url": "https://doi.org/10.1039/d6rp00608f",
     "source": "Chemistry Education Research and Practice",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "sodium ion battery hard carbon review",
     "type": "paper",
     "review": "unreviewed",
@@ -155,7 +155,7 @@
     "url": "https://doi.org/10.1039/d6eb00121a",
     "source": "EES batteries.",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "sodium ion battery hard carbon review",
     "type": "paper",
     "review": "unreviewed",
@@ -183,16 +183,17 @@
     "evidenceLevel": "medium"
   },
   {
-    "title": "Purification and Structural Modification of Spent Lithium-Ion Battery Graphite via Organic and Inorganic Acid Leaching: A Comparative and Statistical Study",
-    "url": "https://doi.org/10.5829/ije.2027.40.06c.02",
-    "source": "International Journal of Engineering",
+    "title": "The thermal runaway and thermal propagation challenge of lithium-ion batteries: a review of the underlying reactions, released energies and methods for thermal safety improvement",
+    "url": "https://doi.org/10.1039/d6eb00122j",
+    "source": "EES batteries.",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "sodium ion battery hard carbon review",
     "type": "paper",
     "review": "unreviewed",
     "topics": [
-      "sodium-ion"
+      "sodium-ion",
+      "thermal-management"
     ],
     "companies": [],
     "technologyRoutes": [
@@ -200,12 +201,16 @@
     ],
     "entityIds": [
       "sodium-ion",
+      "separator",
       "anode",
+      "current-collector",
+      "bms",
+      "thermal-management",
       "sodium-hard-carbon"
     ],
     "evidenceType": "paper",
     "claim": "sodium ion battery hard carbon review",
-    "sourceUrl": "https://doi.org/10.5829/ije.2027.40.06c.02",
+    "sourceUrl": "https://doi.org/10.1039/d6eb00122j",
     "evidenceLevel": "medium"
   },
   {
@@ -213,7 +218,7 @@
     "url": "https://doi.org/10.32604/ee.2026.082598",
     "source": "Energy Engineering",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "dry electrode lithium ion battery manufacturing",
     "type": "paper",
     "review": "unreviewed",
@@ -236,7 +241,7 @@
     "url": "https://doi.org/10.1039/d6ey00160b",
     "source": "EES Catalysis",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "dry electrode lithium ion battery manufacturing",
     "type": "paper",
     "review": "unreviewed",
@@ -259,7 +264,7 @@
     "url": "https://doi.org/10.1039/d6su00473c",
     "source": "RSC Sustainability",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "dry electrode lithium ion battery manufacturing",
     "type": "paper",
     "review": "unreviewed",
@@ -287,11 +292,38 @@
     "evidenceLevel": "medium"
   },
   {
+    "title": "Investigating ball milled Na–Fe–O–P based homogeneous mixtures for Na-ion batteries",
+    "url": "https://doi.org/10.1039/d6mr00059b",
+    "source": "RSC Mechanochemistry",
+    "publishedAt": "2027-01-01",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
+    "query": "solid state battery electrolyte interface",
+    "type": "paper",
+    "review": "unreviewed",
+    "topics": [
+      "sodium-ion",
+      "solid-state",
+      "electrolyte"
+    ],
+    "companies": [],
+    "technologyRoutes": [],
+    "entityIds": [
+      "fast-charge",
+      "sodium-ion",
+      "solid-state",
+      "electrolyte"
+    ],
+    "evidenceType": "paper",
+    "claim": "solid state battery electrolyte interface",
+    "sourceUrl": "https://doi.org/10.1039/d6mr00059b",
+    "evidenceLevel": "medium"
+  },
+  {
     "title": "Electrolysis without electrodes: thermodynamic and kinetic insights into decoupled alkaline water electrolysis",
     "url": "https://doi.org/10.1039/d6fd00117c",
     "source": "Faraday Discussions",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "solid state battery electrolyte interface",
     "type": "paper",
     "review": "unreviewed",
@@ -314,40 +346,11 @@
     "evidenceLevel": "medium"
   },
   {
-    "title": "Effect of engineered cracks in the membrane electrode assembly catalyst layer on the performance of PEMWE cells",
-    "url": "https://doi.org/10.1039/d6fd00118a",
-    "source": "Faraday Discussions",
-    "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
-    "query": "solid state battery electrolyte interface",
-    "type": "paper",
-    "review": "unreviewed",
-    "topics": [
-      "solid-state",
-      "separator",
-      "electrolyte"
-    ],
-    "companies": [],
-    "technologyRoutes": [],
-    "entityIds": [
-      "fast-charge",
-      "sodium-ion",
-      "solid-state",
-      "dry-electrode",
-      "separator",
-      "electrolyte"
-    ],
-    "evidenceType": "paper",
-    "claim": "solid state battery electrolyte interface",
-    "sourceUrl": "https://doi.org/10.1039/d6fd00118a",
-    "evidenceLevel": "medium"
-  },
-  {
     "title": "Extreme-condition reliability of solid-state sodium batteries: interfacial transport–stress–reaction amplification and design principles",
     "url": "https://doi.org/10.1039/d6im00247a",
     "source": "Industrial Chemistry and Materials",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "lithium battery separator electrolyte safety",
     "type": "paper",
     "review": "unreviewed",
@@ -382,7 +385,7 @@
     "url": "https://doi.org/10.1039/d6eb00240d",
     "source": "EES batteries.",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "lithium battery separator electrolyte safety",
     "type": "paper",
     "review": "unreviewed",
@@ -413,41 +416,11 @@
     "evidenceLevel": "medium"
   },
   {
-    "title": "Porphyrin-based materials for rechargeable batteries: molecular design, mechanistic evidence and practical cell validation",
-    "url": "https://doi.org/10.1039/d6eb00204h",
-    "source": "EES batteries.",
-    "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
-    "query": "lithium battery separator electrolyte safety",
-    "type": "paper",
-    "review": "unreviewed",
-    "topics": [
-      "separator",
-      "electrolyte"
-    ],
-    "companies": [],
-    "technologyRoutes": [],
-    "entityIds": [
-      "fast-charge",
-      "sodium-ion",
-      "solid-state",
-      "separator",
-      "electrolyte",
-      "current-collector",
-      "bms",
-      "thermal-management"
-    ],
-    "evidenceType": "paper",
-    "claim": "lithium battery separator electrolyte safety",
-    "sourceUrl": "https://doi.org/10.1039/d6eb00204h",
-    "evidenceLevel": "medium"
-  },
-  {
     "title": "Direct electroleaching and metal recovery from spent lithium-ion battery cathodes using hydroxylated solvents",
     "url": "https://doi.org/10.1039/d6su00552g",
     "source": "RSC Sustainability",
     "publishedAt": "2027-01-01",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "lithium ion battery recycling black mass hydrometallurgy direct recycling",
     "type": "paper",
     "review": "unreviewed",
@@ -482,11 +455,49 @@
     "evidenceLevel": "medium"
   },
   {
+    "title": "Purification and Structural Modification of Spent Lithium-Ion Battery Graphite via Organic and Inorganic Acid Leaching: A Comparative and Statistical Study",
+    "url": "https://doi.org/10.5829/ije.2027.40.06c.02",
+    "source": "International Journal of Engineering",
+    "publishedAt": "2027-01-01",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
+    "query": "lithium ion battery recycling black mass hydrometallurgy direct recycling",
+    "type": "paper",
+    "review": "unreviewed",
+    "topics": [
+      "recycling"
+    ],
+    "companies": [],
+    "technologyRoutes": [
+      "battery-recycling",
+      "black-mass",
+      "hydrometallurgy",
+      "direct-regeneration"
+    ],
+    "entityIds": [
+      "catl",
+      "brunp",
+      "gem",
+      "huayou",
+      "redwood",
+      "li-cycle",
+      "recycling",
+      "anode",
+      "battery-recycling",
+      "black-mass",
+      "hydrometallurgy",
+      "direct-regeneration"
+    ],
+    "evidenceType": "paper",
+    "claim": "lithium ion battery recycling black mass hydrometallurgy direct recycling",
+    "sourceUrl": "https://doi.org/10.5829/ije.2027.40.06c.02",
+    "evidenceLevel": "medium"
+  },
+  {
     "title": "Toward sustainable lithium recovery from secondary resources: Progress, key technologies, and emerging trends",
     "url": "https://doi.org/10.1016/j.apenergy.2026.129432",
     "source": "Applied Energy",
     "publishedAt": "2026-12-04",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
+    "collectedAt": "2026-12-09T06:45:11.687Z",
     "query": "lithium ion battery recycling black mass hydrometallurgy direct recycling",
     "type": "paper",
     "review": "unreviewed",
@@ -516,43 +527,6 @@
     "evidenceType": "paper",
     "claim": "lithium ion battery recycling black mass hydrometallurgy direct recycling",
     "sourceUrl": "https://doi.org/10.1016/j.apenergy.2026.129432",
-    "evidenceLevel": "medium"
-  },
-  {
-    "title": "Synergistic extraction of lithium from spent lithium-ion battery recycling effluent using modified ionic liquids",
-    "url": "https://doi.org/10.1038/s41598-026-82920-w",
-    "source": "Scientific Reports",
-    "publishedAt": "2026-12-04",
-    "collectedAt": "2026-12-08T07:43:01.151Z",
-    "query": "lithium ion battery recycling black mass hydrometallurgy direct recycling",
-    "type": "paper",
-    "review": "unreviewed",
-    "topics": [
-      "recycling"
-    ],
-    "companies": [],
-    "technologyRoutes": [
-      "battery-recycling",
-      "black-mass",
-      "hydrometallurgy",
-      "direct-regeneration"
-    ],
-    "entityIds": [
-      "catl",
-      "brunp",
-      "gem",
-      "huayou",
-      "redwood",
-      "li-cycle",
-      "recycling",
-      "battery-recycling",
-      "black-mass",
-      "hydrometallurgy",
-      "direct-regeneration"
-    ],
-    "evidenceType": "paper",
-    "claim": "lithium ion battery recycling black mass hydrometallurgy direct recycling",
-    "sourceUrl": "https://doi.org/10.1038/s41598-026-82920-w",
     "evidenceLevel": "medium"
   }
 ]
