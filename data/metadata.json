@@ -1,18 +1,12 @@
 {
-  "collectedAt": "2026-12-29T04:13:19.973Z",
+  "collectedAt": "2026-12-30T02:41:34.541Z",
   "sources": {
     "papers": "OpenAlex API",
     "news": "Google News RSS",
     "videos": "YouTube search links",
     "patents": "Google Patents search links"
   },
-  "errors": [
-    {
-      "source": "OpenAlex",
-      "query": "sodium ion battery hard carbon review",
-      "message": "429 Too Many Requests: https://api.openalex.org/works?search=sodium+ion+battery+hard+carbon+review&filter=from_publication_date%3A2025-01-01&sort=publication_date%3Adesc&per-page=4"
-    }
-  ],
+  "errors": [],
   "taxonomy": {
     "topics": [
       "fast-charge",
